@@ -1,10 +1,9 @@
 # CS174 — Course Work
 
-Personal coursework for **CS174** (web programming). This repository contains my lecture notes and assignment submissions for reference and backup.
+Personal coursework for **CS174** (web programming). This repository contains my assignment submissions for reference and backup.
 
 ## Contents
 
-- Lecture slides and notes (`CS174-*.pdf`, `CS174-*.pptx`)
 - Assignments (`assignment1`–`assignment4`) — HTML, CSS, JavaScript, and PHP
 
 ## Academic integrity notice
